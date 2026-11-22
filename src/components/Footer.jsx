@@ -149,9 +149,22 @@ const Footer = () => {
                 <span className="relative z-10">Terms of Service</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </a>
-              <a className="group relative hover:text-white transition-colors duration-300">
+              <a className="group relative cursor-pointer hover:text-white focus:text-white transition-colors duration-300" tabIndex={0}>
                 <span className="relative z-10">Cookie Policy</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
+                <div
+                  role="tooltip"
+                  className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-3 w-72 p-4 rounded-xl bg-gray-800 border border-gray-700 text-xs text-gray-300 leading-relaxed shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus:opacity-100 group-focus:visible transition-all duration-300 z-20"
+                >
+                  <span className="block font-semibold text-white mb-1">
+                    Cookie Policy
+                  </span>
+                  We use cookies and local storage to keep you signed in,
+                  remember your preferences (such as theme), and save your
+                  applications and saved jobs. We do not use cookies to sell
+                  your data. You can clear them anytime from your browser
+                  settings.
+                </div>
               </a>
               <Link
                 to="/contact"
